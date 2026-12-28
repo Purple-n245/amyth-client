@@ -19,14 +19,14 @@
 | Feature | What it does |
 | :--- | :--- |
 | **4 Mod Loaders** | Seamless **Vanilla**, **Fabric**, **Forge**, and **NeoForge** with automatic Mojang Java Runtime (Java 8 / 17 / 21) and optional Snapshots/Betas. |
-| **Modrinth & CurseForge Store** | Built-in 2-column browser for **Mods**, **Resource Packs**, and **Shaders** with Categories, 4 Sort modes, Infinite Scroll, Quick Detail Modal, and automatic dependency resolution (e.g. Fabric API). |
+| **Modrinth & CurseForge Store (Zero API Key)** | Built-in browser for **Mods**, **Resource Packs**, and **Shaders** with 3 view modes (List / Gallery / Compact), Scroll or Pagination, Categories, and automatic dependency resolution (e.g. Fabric API) — CurseForge works out of the box with no API key required. |
+| **Modrinth-Style Detail Window & Auto-Translate** | Clean, borderless floating Detail Window with Chrome-style Maximize/Restore, 8-direction resize, **in-app Modrinth/CurseForge link navigation** (`← Back`), searchable **Versions table** (Channel / MC Version / Platform filters), and **automatic Vietnamese translation** for descriptions & changelogs. |
+| **4 Live Wallpapers & Full Accent Themes** | Built-in `.webm` Live Wallpapers (*Stillwater, Aurora Breeze, Sakura Breeze, Grotto Breeze*) + custom `.mp4`/`.webm`/`.gif`/image backgrounds, synced with 100% client-wide **Accent Themes** (*Amethyst, Cyber Blue, Sakura, Emerald*) and ambient particles that auto-pause in-game. |
+| **3-Step First-Time Setup Wizard** | Auto-detects PC **RAM & CPU threads** to recommend optimal presets for low-end or high-end PCs, live-previews themes/wallpapers, and sets up Offline or Microsoft accounts in seconds. |
 | **Smart Modpack Manager** | Drag & drop `.jar` mods or `.zip` modpacks with automatic loader detection, collapsible groups, exclusive toggling, inline rename, and security whitelist protection. |
 | **Screenshots (F2) & World Backups** | Preview in-game screenshots with 1-click **Copy Image** to Discord, and back up singleplayer worlds to `.zip` in 1 click. |
-| **Discord Rich Presence** | Displays live *Amyth Client* status, Minecraft version, and server on your Discord profile (with privacy toggle to hide server names). |
-| **Smart Crash Report Popup** | Automatically diagnoses common crashes (Out of Memory, missing Fabric API, Java mismatch, GPU driver) with redacted logs and 1-click Copy Log / Discord help. |
-| **60 FPS Customizable UI** | Custom Amethyst Splash Screen, 4 Accent Colors, Built-in Wallpaper Gallery + auto-resizing 2K/4K custom wallpapers, Glass Blur control, Lite Mode, and collapsible Play panels. |
-| **Silent Auto-Update** | Checks GitHub Releases automatically, applies updates silently in the background, and relaunches Amyth Client. |
-| **Security & Isolation** | Isolated instance folders (never touches your existing `.minecraft`), Windows DPAPI (`safeStorage`) encryption, hash verification, and bilingual **English / Tiếng Việt** UI. |
+| **Discord RPC & Smart Crash Diagnostics** | Live *Amyth Client* status on Discord (with privacy toggle), plus automatic crash diagnosis (Out of Memory, missing Fabric API, Java mismatch, GPU driver) with redacted logs. |
+| **Silent Auto-Update & Isolation** | Isolated instance folders (never touches your existing `.minecraft`), Windows DPAPI (`safeStorage`) encryption, silent GitHub Releases auto-update, and full **English / Tiếng Việt** support. |
 
 ---
 
@@ -34,20 +34,25 @@
 
 1. Go to [**Releases**](https://github.com/Purple-n245/amyth-client/releases/latest) and download **`Amyth Client Setup x.x.x.exe`**.
 2. Run the installer. *(If Windows SmartScreen shows a warning because this build is not yet code-signed, click **More info** → **Run anyway**.)*
-3. Launch **Amyth Client** from your Desktop or Start Menu, create a profile, pick a version, and click **LAUNCH**.
+3. Launch **Amyth Client** from your Desktop or Start Menu, complete the quick 3-step setup, pick a version, and click **LAUNCH**.
 
 ---
 
-## 🇻🇳 Giới thiệu nhanh (Tiếng Việt)
+## 🇻🇳 Giới thiệu chi tiết (Tiếng Việt)
 
-**Amyth Client** là Minecraft: Java Edition launcher độc lập, siêu mượt 60 FPS dành cho Windows x64:
+**Amyth Client** là Minecraft: Java Edition launcher độc lập, hiện đại và tối ưu cho Windows x64:
 
-- **Hỗ trợ 4 trình nạp:** **Vanilla**, **Fabric**, **Forge** và **NeoForge**, tự động tải đúng Java Runtime + tùy chọn bật Snapshot / Beta.
-- **Kho tải Modrinth & CurseForge 2 cột:** Tìm và cài 1-click **Mods**, **Resource Packs**, **Shaders** kèm Mục lục danh mục, 4 kiểu sắp xếp, Tự động tải thêm khi cuộn, Xem chi tiết nhanh có ảnh minh họa và tự cài mod phụ thuộc (như Fabric API).
-- **Quản lý Mod & Modpack `.zip` an toàn:** Tự nhận diện loader, gom nhóm đóng/mở gọn gàng, tự tắt mod xung đột, đổi tên trực tiếp và chặn file thực thi độc hại.
-- **Ảnh F2 & Sao lưu Thế giới:** Xem ảnh chụp F2 với nút **Copy ảnh** dán thẳng lên Discord, cùng nút **Sao lưu Thế giới (.zip)** 1-click.
-- **Discord Rich Presence & Báo lỗi Crash thông minh:** Hiện trạng thái chơi game đẹp mắt trên Discord và tự phân tích nguyên nhân crash (đã tự che token/tên máy trước khi copy gửi hỗ trợ).
-- **Giao diện tùy biến sâu & Auto-Update cài ngầm:** Màn hình Splash Art Amethyst, 4 màu nhấn, Bộ hình nền sẵn + ảnh nền 2K/4K tự căn vừa khít, thống kê thời gian chơi, âm thanh báo nhẹ, thông báo ngày lễ và tự động cập nhật ngầm qua GitHub Releases.
+| Tính năng | Điểm nổi bật |
+| :--- | :--- |
+| **Hỗ trợ 4 Trình nạp (Loaders)** | Chuyển đổi mượt giữa **Vanilla**, **Fabric**, **Forge** và **NeoForge**, tự động tải đúng Java Runtime (Java 8 / 17 / 21) và hỗ trợ bật Snapshot / Beta. |
+| **Kho Modrinth & CurseForge (Không cần API Key)** | Tải 1-click **Mods**, **Resource Packs** và **Shaders** với 3 chế độ hiển thị (*Danh sách / Gallery 16:9 / Lưới gọn*), hỗ trợ Cuộn hoặc Phân trang, tự cài mod phụ thuộc (như Fabric API) và dùng CurseForge ngay không cần lấy key. |
+| **Cửa sổ Chi tiết kiểu Modrinth App & Tự động dịch** | Giao diện phẳng đẹp, phóng to/thu nhỏ như Chrome, **mở link sang mod khác ngay trong client** (kèm nút `← Quay lại`), bảng Phiên bản có bộ lọc **Release / Beta / Alpha + MC + Nền tảng**, và **tự động dịch Tiếng Việt** cho mô tả & changelog. |
+| **4 Nền động Live & Hệ thống Accent Theme 100%** | Tích hợp 4 nền động `.webm` (*Suối Thạch Anh, Cực Quang Tuyết, Đồi Hoa Anh Đào, Hang Nấm Ngọc*) + hỗ trợ nền động `.mp4/.webm/.gif` tự chọn, đồng bộ toàn bộ giao diện theo 4 màu Theme (*Amethyst, Cyber Blue, Sakura, Emerald*) và tự tạm dừng khi vào game. |
+| **Trình thiết lập lần đầu 3 bước** | Tự nhận diện **RAM & số luồng CPU** của máy để cảnh báo & đề xuất gói cấu hình tối ưu cho máy yếu/mạnh, xem trước hình nền live và tạo nhanh tài khoản chơi ngay. |
+| **Quản lý Mod & Modpack `.zip` an toàn** | Kéo thả mod `.jar` hoặc modpack `.zip`, tự nhận diện loader, gom nhóm đóng/mở gọn gàng, tự tắt mod xung đột, đổi tên trực tiếp và chặn file thực thi độc hại. |
+| **Ảnh F2 & Sao lưu Thế giới** | Xem thư viện ảnh F2 với nút **Copy ảnh** dán thẳng lên Discord, cùng nút **Sao lưu Thế giới (.zip)** chỉ trong 1 click. |
+| **Discord RPC & Chẩn đoán Crash thông minh** | Hiển thị trạng thái chơi trên Discord (có nút ẩn tên server) và tự phân tích lỗi crash phổ biến (đã tự che token/tên máy trước khi copy gửi hỗ trợ). |
+| **Cập nhật ngầm & Bảo mật cô lập** | Tách biệt hoàn toàn khỏi `.minecraft` gốc, mã hóa dữ liệu nhạy cảm bằng Windows DPAPI (`safeStorage`), tự động cập nhật qua GitHub Releases và hỗ trợ song ngữ **Tiếng Việt / English**. |
 
 **Cài đặt:** Tải file `.exe` mới nhất tại mục [**Releases**](https://github.com/Purple-n245/amyth-client/releases/latest) → chạy bộ cài *(nếu hiện cảnh báo Windows SmartScreen thì chọn **More info** → **Run anyway**)*.
 
